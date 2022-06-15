@@ -1,0 +1,79 @@
+/* CSS by Ritesh Jangir */
+
+.rj-logo {
+  height: 400px;
+}
+
+.swal2-popup {
+  font-size: 0.7rem;
+}
+
+.recLogo {
+  height: 80px;
+  box-sizing: border-box;
+}
+
+.rj-box {
+  align-items: center;
+}
+
+.scrollBox .btn {
+  background: #ff7f7f;
+  border: #ff3232;
+  margin-right: 3px;
+}
+
+.scrollBox .btn:hover {
+  background: #ff3232;
+}
+
+.bootstrap-tagsinput .tag {
+  margin-right: 2px;
+  color: white !important;
+  background-color: #0dcaf0;
+  padding: 0.2rem;
+}
+
+.bootstrap-tagsinput {
+  min-width: 100% !important;
+  padding: .370rem .70rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.nav-pills .active {
+  background-color: #0dcaf0 !important;
+}
+
+.nav-item .active {
+  background-color: #0dcaf0 !important;
+  color: white!important;
+  border-radius: 5px;
+}
+
+.nav-item .nav-link:hover {
+  background-color: #0dcaf0 !important;
+  color: white!important;
+  border-radius: 5px;
+}
+
+
+@media screen and (max-width: 758px) {
+  .parent {
+    width: 100%;
+    margin-top: 18%;
+    transform: translateY(-50%);
+    box-sizing: border-box;
+    overflow-x: scroll;
+    white-space: nowrap;
+  }
+
+  .child {
+    height: 100%;
+    margin-right: 30px;
+    padding-bottom: 8px;
+    box-sizing: border-box;
+    display: inline-block;
+  }
+}
